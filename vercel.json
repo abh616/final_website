@@ -1,0 +1,7 @@
+{
+  "routes": [
+    { "src": "/about", "dest": "/about.html" },
+    { "src": "/careers", "dest": "/careers.html" },
+    { "src": "/services/data-analytics", "dest": "/services/data-analytics.html" }
+  ]
+}
